@@ -459,6 +459,7 @@
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Harshit-spec20/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [1267-count-servers-that-communicate](https://github.com/Harshit-spec20/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/Harshit-spec20/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 ## Sliding Window
 |  |
 | ------- |
@@ -601,4 +602,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Harshit-spec20/LeetCode/tree/master/0141-linked-list-cycle) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Harshit-spec20/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
