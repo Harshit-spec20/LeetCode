@@ -1,18 +1,23 @@
-import java.util.Arrays;
-import java.util.HashMap;
-import java.util.Map;
 
 class Solution {
     public int maxSelectedElements(int[] nums) {
         Arrays.sort(nums);
-        Map<Integer, Integer> dp = new HashMap<>();
-        int ans = 1;
-        for (int x : nums) {
-            int incLen = dp.getOrDefault(x, 0) + 1;
-            int curLen = dp.getOrDefault(x - 1, 0) + 1;
-            dp.put(x + 1, Math.max(dp.getOrDefault(x + 1, 0), incLen));
-            dp.put(x, Math.max(dp.getOrDefault(x, 0), curLen));
-            ans = Math.max(ans, Math.max(incLen, curLen));
+        int dp0 = 1, dp1 = 1, ans = 1;
+        for (int i = 1; i < nums.length; i++) {
+            int diff = nums[i] - nums[i - 1];
+            if (diff == 0) {
+                dp1 = dp0 + 1;
+            } else if (diff == 1) {
+                dp0++;
+                dp1++;
+            } else if (diff == 2) {
+                dp0 = dp1 + 1;
+                dp1 = 1;
+            } else {
+                dp0 = 1;
+                dp1 = 1;
+            }
+            ans = Math.max(ans, Math.max(dp0, dp1));
         }
         return ans;
     }
