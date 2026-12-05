@@ -423,6 +423,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Harshit-spec20/LeetCode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Harshit-spec20/LeetCode/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/Harshit-spec20/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harshit-spec20/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Harshit-spec20/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Number Theory
 |  |
@@ -459,6 +460,7 @@
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Harshit-spec20/LeetCode/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Harshit-spec20/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/Harshit-spec20/LeetCode/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harshit-spec20/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -529,6 +531,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/Harshit-spec20/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/Harshit-spec20/LeetCode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Harshit-spec20/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Harshit-spec20/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Harshit-spec20/LeetCode/tree/master/3726-remove-zeros-in-decimal-representation) |
 ## Matrix
 |  |
